@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: prompt-registry-demo
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:your-openai-api-key}
+
+langfuse:
+  public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-default}
+  secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-default}
+  host: ${LANGFUSE_HOST:https://cloud.langfuse.com}
